@@ -1,0 +1,33 @@
+.stats {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px var(--shadow-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.stats__item {
+  text-align: center;
+  margin: 10px;
+}
+
+.stats__number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--highlight);
+}
+
+.stats__label {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 576px) {
+  .stats {
+    flex-direction: column;
+  }
+}

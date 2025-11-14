@@ -1,0 +1,204 @@
+.amigos__header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.amigos__title {
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.amigos__subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.amigos__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.friend__card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 12px var(--shadow-light);
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.friend__card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.friend__avatar_container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.friend__avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid var(--highlight);
+  background: white;
+}
+
+.friend__level {
+  position: absolute;
+  bottom: -5px;
+  right: calc(50% - 60px);
+  background: var(--highlight);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.friend__info {
+  flex: 1;
+}
+
+.friend__name {
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.friend__stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.friend__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.stat__label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.stat__value {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--highlight);
+}
+
+.friend__progress_bar {
+  width: 100%;
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.friend__progress_fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--highlight), #ffb74d);
+  transition: width 0.3s ease;
+}
+
+.friend__favorite {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  padding: 10px;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+.favorite__label {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.favorite__type {
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  color: white;
+}
+
+.type__grass {
+  background: linear-gradient(135deg, #78c850, #a7db8d);
+}
+
+.type__fire {
+  background: linear-gradient(135deg, #f08030, #f5ac78);
+}
+
+.type__water {
+  background: linear-gradient(135deg, #6890f0, #9db7f5);
+}
+
+.type__psychic {
+  background: linear-gradient(135deg, #f85888, #fa92b2);
+}
+
+.type__fighting {
+  background: linear-gradient(135deg, #c03028, #d67873);
+}
+
+.friend__action {
+  text-align: center;
+  padding: 12px;
+  background: var(--highlight);
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.friend__card:hover .friend__action {
+  background: #ff9800;
+  transform: scale(1.02);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .amigos__title {
+    font-size: 2rem;
+  }
+  
+  .amigos__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .amigos__title {
+    font-size: 1.75rem;
+  }
+  
+  .friend__card {
+    padding: 20px;
+  }
+  
+  .friend__avatar {
+    width: 80px;
+    height: 80px;
+  }
+}

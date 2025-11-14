@@ -1,0 +1,49 @@
+:root {
+  /* Gradientes de fundo */
+  --bg-gradient-start: #e3f2fd;
+  --bg-gradient-end: #bbdefb;
+  
+  /* Sombras */
+  --shadow-light: rgba(0, 0, 0, 0.1);
+
+  /* Botões e menus */
+  --button-bg: #fefefe00;
+  --menu-bg: #f4f7fb;
+
+  /* Cores de fontes e ícones */
+  --text-primary: #5b5f6e;
+  --text-secondary: #9ea7b5;
+  --highlight: #ffa726;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(to top, var(--bg-gradient-start), var(--bg-gradient-end));
+  margin: 0;
+  padding: 0;
+}
+
+.main {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3% 2% 0 2%;
+}
+
+/* Responsividade */
+@media (max-width: 576px) {
+  .main {
+    padding: 5% 3% 0 3%;
+  }
+}
